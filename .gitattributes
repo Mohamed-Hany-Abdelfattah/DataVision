@@ -1,0 +1,10 @@
+# ---------------------------------------------------------------------------
+# Language statistics
+# ---------------------------------------------------------------------------
+# The exported Plotly dashboard is a generated artifact of the notebook, not
+# hand-written source, so keep it out of the language breakdown.
+python/loan_dashboard.html linguist-generated=true
+
+# All analysis code lives inside the notebooks — report it as Python.
+*.ipynb linguist-language=Python
+*.ipynb linguist-detectable=true
