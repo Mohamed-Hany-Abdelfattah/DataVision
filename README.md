@@ -84,14 +84,6 @@ Notebook: **[python/loan_data_cleaning.ipynb](python/loan_data_cleaning.ipynb)**
 
 Notebook: **[python/loan_data_visualization.ipynb](python/loan_data_visualization.ipynb)** — trend, geography, purpose mix, interest distribution, profitability, and an exported interactive Plotly dashboard (`loan_dashboard.html`).
 
-| Default rate by grade | Funded vs. received by month |
-|---|---|
-| ![Default rate by grade](screenshots/charts/default_rate_by_grade.png) | ![Monthly funded vs received](screenshots/charts/monthly_funded_vs_received.png) |
-
-| Default rate by purpose |
-|---|
-| ![Default rate by purpose](screenshots/charts/default_rate_by_purpose.png) |
-
 ---
 
 ## 🗄️ 2 · SQL Server — Load, Validate, Package

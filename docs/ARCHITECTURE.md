@@ -254,12 +254,12 @@ turns a bug into a visible disagreement instead of a silent wrong number.
 | `data/raw/financial_loan_data.xlsx` | — | cleaning notebook |
 | `data/raw/financial_loan.csv` | — | reference / parity checks |
 | `python/loan_data_cleaning.ipynb` | `data/processed/financial_loan_cleaned.csv` | SQL, Power BI, viz notebook |
-| `python/loan_data_visualization.ipynb` | `python/loan_dashboard.html`, charts | README, exploration |
+| `python/loan_data_visualization.ipynb` | `python/loan_dashboard.html`, PNG exports | exploration |
 | `sql/01_load.sql` | `dbo.Loans` | `02`–`04` |
 | `sql/02_analysis.sql` … `04_procs.sql` | analysis, views, procedures | analysts, SSMS |
 | `powerbi/Datavision.pbix` | report + model | end users |
 | `powerbi/theme/BankLoan_Theme.json` | visual theme | `.pbix` |
-| `screenshots/` | report pages, generated charts | README |
+| `screenshots/` | report pages | README |
 | `docs/` | presentation, guides, this documentation | reviewers |
 
 ---

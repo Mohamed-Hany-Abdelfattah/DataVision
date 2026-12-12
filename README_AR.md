@@ -81,14 +81,6 @@
 
 الدفتر الثاني: **[python/loan_data_visualization.ipynb](python/loan_data_visualization.ipynb)** — الاتجاه الشهري، الخريطة الجغرافية، مزيج الأغراض، توزيع الفائدة، الربحية، ولوحة Plotly تفاعلية.
 
-| نسبة التعثر حسب الدرجة | الممول مقابل المحصل شهرياً |
-|---|---|
-| ![نسبة التعثر حسب الدرجة](screenshots/charts/default_rate_by_grade.png) | ![الممول والمحصل](screenshots/charts/monthly_funded_vs_received.png) |
-
-| نسبة التعثر حسب الغرض |
-|---|
-| ![نسبة التعثر حسب الغرض](screenshots/charts/default_rate_by_purpose.png) |
-
 ---
 
 ## 🗄️ 2 · SQL Server — التحميل والتحقق

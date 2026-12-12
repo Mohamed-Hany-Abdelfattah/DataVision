@@ -80,8 +80,7 @@ Outputs:
 
 - **`loan_dashboard.html`** — standalone Plotly dashboard (open in any browser, no
   server needed)
-- **PNG charts** used in the repository documentation
-  (`screenshots/charts/`)
+- **PNG figure exports** written locally by the notebook (not part of the repository)
 
 The notebook also opens the HTML automatically with `webbrowser`, so running the
 last cells on a laptop pops the dashboard up.
