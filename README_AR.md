@@ -46,8 +46,6 @@
 | [التفاعلية](#-الميزات-التفاعلية-المتقدمة) | RLS · Drill Through · Drill Down · Tooltip · Parameters |
 | [النتائج](#-أهم-النتائج) | الاستنتاجات والتوصيات |
 | [التحقق](#-التحقق-—ثلاث-أدوات-ورقم-واحد) | تطابق الأرقام بين الأدوات |
-| [هيكل المشروع](#-هيكل-المشروع) | خريطة الملفات |
-| [التشغيل](#-التشغيل) | إعادة إنتاج المشروع |
 | [الفريق](#-الفريق--datavision) | الأدوار والمشرفون |
 
 ---
@@ -210,48 +208,6 @@
 | الـDTI الموزون | 13.62% | 13.62% | 13.62% |
 
 > تطابق ثلاث أدوات مستقلة في نفس الإجماليات هو الدليل الأساسي على صحة المشروع.
-
----
-
-## 📁 هيكل المشروع
-
-```
-DataVision/
-├── assets/                 # صور الغلاف ومخطط المسار
-├── data/
-│   ├── raw/                # البيانات الأصلية (24 عموداً)
-│   └── processed/          # البيانات النظيفة (39 عموداً)
-├── python/                 # دفاتر التنظيف والرسم
-├── sql/                    # التحميل · التحليل · Views · Procedures
-├── powerbi/                # ملف .pbix وتوثيق الموديل والـDAX والثيم
-├── screenshots/            # صور الصفحات والرسوم المولّدة
-├── docs/                   # البنية · قاموس البيانات · النتائج · الأدلة
-├── README.md               # English
-└── README_AR.md            # العربية
-```
-
----
-
-## ▶️ التشغيل
-
-```bash
-# 1 — بيئة بايثون
-pip install -r python/requirements.txt
-
-# 2 — إعادة إنتاج المسار
-#     python/loan_data_cleaning.ipynb        → financial_loan_cleaned.csv
-#     python/loan_data_visualization.ipynb   → loan_dashboard.html
-
-# 3 — SQL Server (بالترتيب)
-#     01_load.sql → 02_analysis.sql → 03_views.sql → 04_procs.sql
-#     عدّل مسار BULK INSERT ليشير إلى data/processed/financial_loan_cleaned.csv
-
-# 4 — Power BI
-#     افتح powerbi/Datavision.pbix
-#     حدّث مسار البيانات إلى data/processed ثم Refresh
-```
-
-**المتطلبات:** Python 3.10+ · SQL Server 2019+ · Power BI Desktop (أحدث إصدار)
 
 ---
 

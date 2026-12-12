@@ -48,8 +48,6 @@ This project follows **38,576 US loans** through a complete analytics pipeline a
 | [Interactivity](#-advanced-interactivity) | RLS · drill-through · drill-down · tooltips · parameters |
 | [Insights](#-key-insights) | Findings and recommendations |
 | [Validation](#-validation--three-tools-one-number) | Cross-tool consistency |
-| [Structure](#-repository-structure) | Repository map |
-| [Quick start](#-quick-start) | Reproduce the project |
 | [Team](#-team--datavision) | Roles and supervisors |
 | [Documentation](#-documentation) | Presentation and defense guides |
 
@@ -213,50 +211,6 @@ Full analysis, caveats and methodology: **[docs/INSIGHTS.md](docs/INSIGHTS.md)**
 | Weighted DTI | 13.62% | 13.62% | 13.62% |
 
 > Three independent tools producing identical totals is the project's core proof of correctness.
-
----
-
-## 📁 Repository structure
-
-```
-DataVision/
-├── assets/                 # README banner and social preview
-├── data/
-│   ├── raw/                # original dataset (24 columns)
-│   └── processed/          # cleaned dataset (39 columns)
-├── python/                 # cleaning + visualization notebooks
-├── sql/                    # load · analysis · views · procedures
-├── powerbi/                # .pbix report, semantic model docs, theme
-├── screenshots/            # report pages and generated charts
-├── docs/                   # architecture, dictionary, insights, guides
-├── README.md               # English
-├── README_AR.md            # العربية
-├── CITATION.cff
-└── LICENSE
-```
-
----
-
-## ▶️ Quick start
-
-```bash
-# 1 — Python environment
-pip install -r python/requirements.txt
-
-# 2 — Reproduce the pipeline
-#     python/loan_data_cleaning.ipynb        → financial_loan_cleaned.csv
-#     python/loan_data_visualization.ipynb   → loan_dashboard.html
-
-# 3 — SQL Server (run in order)
-#     01_load.sql → 02_analysis.sql → 03_views.sql → 04_procs.sql
-#     point BULK INSERT at data/processed/financial_loan_cleaned.csv
-
-# 4 — Power BI
-#     open powerbi/Datavision.pbix
-#     update the data folder to data/processed, then Refresh
-```
-
-**Requirements:** Python 3.10+ · SQL Server 2019+ · Power BI Desktop (latest)
 
 ---
 
