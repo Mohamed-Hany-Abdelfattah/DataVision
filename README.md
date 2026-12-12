@@ -1,3 +1,5 @@
+![DataVision — Bank Loan Analysis & Credit Risk Intelligence](assets/cover.png)
+
 # Bank Loan Analysis & Credit Risk Intelligence
 
 ### An end-to-end data pipeline — from a raw Excel file to an interactive lending-risk dashboard
