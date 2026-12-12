@@ -1,4 +1,4 @@
-![DataVision — Bank Loan Analysis & Credit Risk Intelligence](assets/hero_banner.png)
+![DataVision — Bank Loan Analysis & Credit Risk Intelligence](assets/cover.png)
 
 # Bank Loan Analysis & Credit Risk Intelligence
 
