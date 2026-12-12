@@ -137,6 +137,8 @@ Six pages, one narrative: **Home → Summary → Overview → Risk Insights → 
 | **Details** | Loan-level table, Good-rate gauge vs. 85% target, profit by purpose, income by grade |
 | **TT Loan** | Hidden **report-page tooltip** with six KPIs |
 
+**How to read it:** start on **Home** — it links to every page and states the data-quality line. **Summary** answers *how much money and how healthy the portfolio is*; **Overview** answers *where and when the lending happens*; **Risk Insights** answers *which segments default*; **Details** answers *which individual loans are behind it*. The screenshots below show each page.
+
 <p align="center">
   <img src="screenshots/01_home.png" width="100%" alt="Home page"/>
 </p>
