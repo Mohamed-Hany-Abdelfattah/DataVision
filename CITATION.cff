@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, please cite it as below."
+title: "DataVision — Bank Loan Analysis & Credit Risk Intelligence"
+abstract: >-
+  An end-to-end analytics project on 38,576 US bank loans (2021): data cleaning
+  and feature engineering in Python, loading, validation and modelling in
+  SQL Server, and an interactive risk report in Power BI with DAX, RLS,
+  drill-through, drill-down and report-page tooltips.
+authors:
+  - family-names: Hany
+    given-names: Mohamed
+    alias: Mohamed-Hany-Abdelfattah
+  - family-names: Elsayed
+    given-names: Roqia
+  - family-names: Elrahbeny
+    given-names: Kenzy
+  - family-names: Makhlouf
+    given-names: Mariam
+  - family-names: Mahmoud
+    given-names: Mostafa
+  - family-names: Mohamed
+    given-names: Abdulrahman
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-12-12"
+repository-code: "https://github.com/Mohamed-Hany-Abdelfattah/DataVision"
+keywords:
+  - credit risk
+  - data analysis
+  - power bi
+  - sql server
+  - python
+  - dashboard
+  - dax
+  - depi
