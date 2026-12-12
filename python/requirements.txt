@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1
+matplotlib>=3.7
+plotly>=5.18
+pygwalker>=0.4
+jupyter>=1.0
