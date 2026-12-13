@@ -55,7 +55,7 @@ Run them in this order — the visualization notebook expects the cleaned CSV.
 | Geography | `State Name`, `Country` |
 | Quality | `Is Income Outlier` (`annual_income > 300,000`) |
 
-Full definitions: [`../docs/DATA_DICTIONARY.md`](../docs/DATA_DICTIONARY.md#5--engineered-features-15).
+Full definitions: [`../docs/DOCUMENTATION.md`](../docs/DOCUMENTATION.md#5--engineered-features-15).
 
 > **No rows are dropped and nothing is imputed.** The clean-up is about
 > consistency and derived features, not repair of missing data — there was none.

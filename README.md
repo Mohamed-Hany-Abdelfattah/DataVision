@@ -66,7 +66,7 @@ This project follows **38,576 US loans** through a complete analytics pipeline a
 
 **15 engineered features:** `Loan Category` · `Is Bad` · `Is Current` · `Term Months` · `Emp Length Order` · `Sub Grade No` · `Income Band` (+ order) · `DTI Band` (+ order) · `Interest Band` · `State Name` · `Country` · `Net Amount` · `Is Income Outlier`
 
-Full column-by-column reference: **[docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md)**
+Full column-by-column reference: **[docs/DOCUMENTATION.md — Data Dictionary](docs/DOCUMENTATION.md#data-dictionary)**
 
 ---
 
@@ -189,7 +189,7 @@ Model, DAX and RLS documentation: **[powerbi/README.md](powerbi/README.md)**
 3. **Monitor lower-income segments.** 17.1% default rate under $40K deserves its own policy band.
 4. **Cap geographic concentration.** California first, then New York and Texas.
 
-Full analysis, caveats and methodology: **[docs/INSIGHTS.md](docs/INSIGHTS.md)**
+Full analysis, caveats and methodology: **[docs/DOCUMENTATION.md — Insights & Methodology](docs/DOCUMENTATION.md#insights--methodology)**
 
 ---
 
@@ -228,9 +228,7 @@ Full analysis, caveats and methodology: **[docs/INSIGHTS.md](docs/INSIGHTS.md)**
 
 | File | Content |
 |---|---|
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Data flow, design decisions, model and indexing strategy |
-| [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md) | All 39 columns with type, range and meaning |
-| [`docs/INSIGHTS.md`](docs/INSIGHTS.md) | Deep-dive findings, methodology and caveats |
+| [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md) | Architecture, data dictionary (all 39 columns), and insights & methodology |
 | [`powerbi/README.md`](powerbi/README.md) | Model, relationships, DAX measures, RLS roles |
 | [`sql/README.md`](sql/README.md) | Scripts, validation results, views and procedures |
 | [`python/README.md`](python/README.md) | Notebook flow, cleaning steps, engineered features |

@@ -63,7 +63,7 @@
 
 **الأعمدة المشتقة:** `Loan Category` · `Is Bad` · `Is Current` · `Term Months` · `Emp Length Order` · `Sub Grade No` · `Income Band` (+ ترتيب) · `DTI Band` (+ ترتيب) · `Interest Band` · `State Name` · `Country` · `Net Amount` · `Is Income Outlier`
 
-مرجع كل عمود بالتفصيل: **[docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md)**
+مرجع كل عمود بالتفصيل: **[docs/DOCUMENTATION.md — قاموس البيانات](docs/DOCUMENTATION.md#data-dictionary)**
 
 ---
 
@@ -186,7 +186,7 @@
 3. **راقب شرائح الدخل الأقل** — 17.1% تحت 40 ألف تستحق سياسة مستقلة.
 4. **ضع سقفاً للتركيز الجغرافي** — كاليفورنيا أولاً، ثم نيويورك وتكساس.
 
-التحليل الكامل والتحفظات: **[docs/INSIGHTS.md](docs/INSIGHTS.md)**
+التحليل الكامل والتحفظات: **[docs/DOCUMENTATION.md — النتائج والمنهجية](docs/DOCUMENTATION.md#insights--methodology)**
 
 ---
 
@@ -225,9 +225,7 @@
 
 | الملف | المحتوى |
 |---|---|
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | مسار البيانات وقرارات التصميم واستراتيجية الفهرسة |
-| [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md) | كل الأعمدة الـ39 بالنوع والمدى والمعنى |
-| [`docs/INSIGHTS.md`](docs/INSIGHTS.md) | تحليل النتائج والمنهجية والتحفظات |
+| [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md) | البنية، قاموس البيانات (كل الـ39 عمود)، والنتائج والمنهجية |
 | [`powerbi/README.md`](powerbi/README.md) | الموديل والعلاقات ومقاييس DAX وأدوار RLS |
 | [`sql/README.md`](sql/README.md) | السكربتات ونتائج التحقق والـViews والـProcedures |
 | [`python/README.md`](python/README.md) | مسار الدفاتر وخطوات التنظيف والخصائص |
