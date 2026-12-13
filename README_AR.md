@@ -232,7 +232,6 @@
 | [`sql/README.md`](sql/README.md) | السكربتات ونتائج التحقق والـViews والـProcedures |
 | [`python/README.md`](python/README.md) | مسار الدفاتر وخطوات التنظيف والخصائص |
 | `docs/DataVision_Presentation.pptx` | عرض التخرج النهائي (49 سلايد) |
-| `docs/*_AR.pdf` | أدلة المناقشة بالعربية (Power BI · SQL · Python) |
 
 ---
 

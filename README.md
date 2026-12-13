@@ -49,7 +49,7 @@ This project follows **38,576 US loans** through a complete analytics pipeline a
 | [Insights](#-key-insights) | Findings and recommendations |
 | [Validation](#-validation--three-tools-one-number) | Cross-tool consistency |
 | [Team](#-team--datavision) | Roles and supervisors |
-| [Documentation](#-documentation) | Presentation and defense guides |
+| [Documentation](#-documentation) | Presentation file and documentation |
 
 ---
 
@@ -235,7 +235,6 @@ Full analysis, caveats and methodology: **[docs/INSIGHTS.md](docs/INSIGHTS.md)**
 | [`sql/README.md`](sql/README.md) | Scripts, validation results, views and procedures |
 | [`python/README.md`](python/README.md) | Notebook flow, cleaning steps, engineered features |
 | `docs/DataVision_Presentation.pptx` | Final 49-slide graduation presentation |
-| `docs/*_AR.pdf` | Arabic discussion guides (Power BI · SQL · Python) |
 
 ---
 

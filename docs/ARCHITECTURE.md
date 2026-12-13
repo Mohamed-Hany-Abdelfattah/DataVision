@@ -260,7 +260,7 @@ turns a bug into a visible disagreement instead of a silent wrong number.
 | `powerbi/Datavision.pbix` | report + model | end users |
 | `powerbi/theme/BankLoan_Theme.json` | visual theme | `.pbix` |
 | `screenshots/` | report pages | README |
-| `docs/` | presentation, guides, this documentation | reviewers |
+| `docs/` | presentation, this documentation | reviewers |
 
 ---
 
