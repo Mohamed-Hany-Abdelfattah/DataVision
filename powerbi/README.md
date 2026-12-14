@@ -51,7 +51,7 @@ filter context survives a page change.
 |---|---|---|---|
 | **Loans** | Fact, imported from CSV | 38,576 | 35 columns; `id` is the key. |
 | **Calendar** | Calculated (Power Query `List.Dates`) | 346 days (2021-01-01 → 2021-12-12) | `Date` is the key; `dataCategory: Time`. |
-| **`_Measures`** | Measure-only table | 79 measures | Grouped into 8 display folders. |
+| **`_Measures`** | Measure-only table | 88 measures | Grouped into display folders (92 measures in the model including the `Risk Threshold` what-if helpers). |
 | **Metric** | Disconnected DAX table | 3 | Applications · Funded Amount · Amount Received, with a hidden sort column. |
 | **Dimension Parameter** | Field parameter | 6 | Purpose · Grade · Home Ownership · Term · State · Income Band. |
 | **Risk Threshold** | What-if (`GENERATESERIES(5,30,1)`) | 26 | Feeds `Risk Threshold Value` and `Loans Above DTI Threshold`. |
@@ -80,7 +80,8 @@ avoid inactive-relationship confusion.
 
 ## 3 · Measures by folder
 
-79 measures, 8 display folders. Presentation helpers are separated from business
+88 measures across the display folders below (92 in the model including the
+what-if helpers). Presentation helpers are separated from business
 logic so one number is never calculated twice.
 
 ### `01 Core KPIs` (5)
@@ -100,6 +101,10 @@ RETURN DIVIDE ( WeightedSum, TotalLoanAmt )
 Month-to-date and previous-month-to-date versions of the same five KPIs.
 `PMTD` is computed with `DATEADD` over the prior month, using the same
 day-of-month cut so the comparison is like-for-like.
+
+### `03 Quality / risk` (4)
+
+`Funded Charge-off Rate` · `Loss Given Default` · `Portfolio at Risk` · `Portfolio at Risk %`
 
 ### `04 MoM` (5)
 
@@ -136,10 +141,11 @@ Keeps conditional formatting out of the visual and inside the model.
 | `Avg Annual Income` | `AVERAGE ( Loans[annual_income] )` |
 | `Heatmap Color` · `Purpose Color` · `Profit Color` · `Status Color` | conditional-format helpers |
 
-### `08 Metric switch & text` (18)
+### `08 Metric switch & text` (22)
 
 `Selected Metric` · `Selected Metric Label` · `Selected Filters` · `Data As Of` ·
-the six `Overview Title …` strings · `Insight Key Takeaways` · `Insight Term` ·
+the seven `Overview Title …` strings · `Breakdown Metric` · `Breakdown Tooltip Apps` ·
+`Breakdown Tooltip Risk Lift` · `Insight Key Takeaways` · `Insight Term` ·
 `Insight Riskiest Purpose` · `Gauge Min` / `Gauge Max` / `Internal Target (85%)` ·
 `Label Current Loans` / `Label Current Pct` / `Label Income Outliers`.
 

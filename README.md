@@ -132,8 +132,8 @@ Six pages, one narrative: **Home → Summary → Overview → Risk Insights → 
 |---|---|
 | **Home** | Landing page with navigation to every analytical page and the data-quality line |
 | **Summary** | Executive KPIs — funded, received, MTD vs. PMTD, MoM arrows, Good/Bad donuts, status table |
-| **Overview** | Trend, geography, term, purpose, employment length, home ownership — all driven by **one metric switcher** |
-| **Risk Insights** | Default rate by grade / sub-grade / term, alongside average interest — with a heatmap matrix |
+| **Overview** | Trend, geography, term, purpose, employment length, home ownership — all driven by **one metric switcher** plus a **break-down-by dimension switcher** |
+| **Risk Insights** | Default rate by grade / sub-grade / term, alongside average interest — with a heatmap matrix and a **risk-appetite DTI threshold** control |
 | **Details** | Loan-level table, Good-rate gauge vs. 85% target, profit by purpose, income by grade |
 | **TT Loan** | Hidden **report-page tooltip** with six KPIs |
 
@@ -162,10 +162,10 @@ Model, DAX and RLS documentation: **[powerbi/README.md](powerbi/README.md)**
 | **Row-Level Security (RLS)** | 8 roles: California / New York / Texas Only · Grade A–B / C–D / E–G Only · High Income Only · Low DTI Only |
 | **Drill-through** | `Details` page is a drill-through target on `State Name` and `grade`, single-select enforced |
 | **Drill-down** | `Date Hierarchy` (Year → Quarter → Month → Date) and `Grade Hierarchy` (Grade → Sub Grade) |
-| **Report-page tooltip** | `TT Loan` (320×220) with Applications · Funded · Bad Loan % · Avg Interest · Charge-off Rate · LGD — assigned to 8 visuals |
-| **Dynamic parameters** | Metric parameter (3 metrics · 6 visuals) · Field parameter (6 dimensions) · What-if `Risk Threshold` 5%–30% |
+| **Report-page tooltip** | `TT Loan` (320×220) with Applications · Funded · Bad Loan % · Avg Interest · Charge-off Rate · LGD — assigned to all **64 data visuals** across the six pages (slicers don't support tooltips); charts also carry `Risk Lift` + `Total Loan Applications` in their native tooltips |
+| **Dynamic parameters** | Metric parameter (3 metrics · 6 visuals) · Field parameter (6 dimensions) driving the **BREAK DOWN BY** dropdown · What-if `Risk Threshold` 5%–30% with a live loan-count readout |
 
-> **Note on scope:** the metric parameter is wired across the Overview page; the field and what-if parameters are built in the semantic model and ready to be surfaced on any page.
+> **All three parameters are live:** the metric switcher and the break-down-by dropdown sit on **Overview**; the what-if threshold sits on **Risk Insights** with a card that recalculates loans above the DTI line (15% → 16,155 loans · 41.9% of the book).
 
 ---
 
@@ -238,7 +238,6 @@ Full analysis, caveats and methodology: **[docs/DOCUMENTATION.md — Insights & 
 
 ## 🛣️ If we had more time
 
-- Surface the field and what-if parameters on the Risk page as first-class controls.
 - Add a forecasting layer (Propensity/PD model) instead of descriptive risk tiers.
 - Publish the report to Power BI Service with RLS-driven app audiences.
 - Automate the pipeline (parameterised load → scheduled refresh).
