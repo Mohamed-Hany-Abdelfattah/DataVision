@@ -6,9 +6,9 @@
 
 **فريق DataVision** · مشروع تخرج · مبادرة رواد مصر الرقمية (DEPI)
 
-[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
-[![Power BI](https://img.shields.io/badge/Power%20BI-DAX%20%7C%20RLS-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](python/README.md)
+[![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white)](sql/README.md)
+[![Power BI](https://img.shields.io/badge/Power%20BI-DAX%20%7C%20RLS-F2C811?logo=powerbi&logoColor=black)](powerbi/README.md)
 
 ---
 
