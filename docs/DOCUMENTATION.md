@@ -1,5 +1,7 @@
 # DataVision — Documentation
 
+[DataVision](../README.md) · [Python](../python/README.md) · [SQL Server](../sql/README.md) · [Power BI](../powerbi/README.md) · **Docs**
+
 Architecture, data dictionary and insights & methodology for the Bank Loan
 Analysis & Credit Risk Intelligence project, combined in one file.
 

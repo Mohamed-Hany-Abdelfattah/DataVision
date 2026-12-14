@@ -1,5 +1,7 @@
 # Python Layer
 
+[DataVision](../README.md) · **Python** · [SQL Server](../sql/README.md) · [Power BI](../powerbi/README.md) · [Docs](../docs/DOCUMENTATION.md)
+
 Two notebooks: one cleans and engineers, one explores and exports a standalone
 dashboard. Everything runs locally with the files in this folder.
 

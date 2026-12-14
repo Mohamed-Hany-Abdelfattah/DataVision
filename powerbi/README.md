@@ -1,5 +1,7 @@
 # Power BI Layer
 
+[DataVision](../README.md) · [Python](../python/README.md) · [SQL Server](../sql/README.md) · **Power BI** · [Docs](../docs/DOCUMENTATION.md)
+
 **`powerbi/Datavision.pbix`** — semantic model + six-page report.
 
 Open with **Power BI Desktop** (latest). On first open, point the data source at

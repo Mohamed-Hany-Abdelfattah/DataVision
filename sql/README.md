@@ -1,5 +1,7 @@
 # SQL Server Layer
 
+[DataVision](../README.md) · [Python](../python/README.md) · **SQL Server** · [Power BI](../powerbi/README.md) · [Docs](../docs/DOCUMENTATION.md)
+
 **Database:** `DatavisionDB` · **Table:** `dbo.Loans` · **SQL Server 2019+**
 
 Run the scripts **in order** from SSMS (or `sqlcmd`). Every script is idempotent:
