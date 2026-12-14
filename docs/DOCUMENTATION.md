@@ -59,7 +59,7 @@ fit together. For the column-level reference see
         │  SQL Server · DatavisionDB   │   │  Power BI · Datavision.pbix │
         │  01_load    16-col load      │   │  Power Query import         │
         │  02_analysis  12 analyses    │   │  Calendar (M)               │
-        │  03_views     5 views        │   │  79 DAX measures            │
+        │  03_views     5 views        │   │  92 DAX measures            │
         │  04_procs     3 procedures    │   │  6 pages · 8 RLS roles      │
         └────────────────┬─────────────┘   └─────────┬──────────────────┘
                          │                           │
@@ -183,7 +183,7 @@ Detail and expected results: [`../sql/README.md`](../sql/README.md).
 
 ### Measure design
 
-79 measures in 8 display folders — see
+92 measures in display folders — see
 [`../powerbi/README.md`](../powerbi/README.md#measures-by-folder). Three rules:
 
 1. **Weight, don't average.** `Avg Interest Rate` and `Avg DTI` are
@@ -208,15 +208,17 @@ gold `#C9A227`.
 |---|---|---|
 | Drill-through | `Details` | Targets `State Name` and `grade`, `requireSingleSelect = true` on both |
 | Drill-down | Overview / Details | `Calendar.Date Hierarchy` (Year→Quarter→Month→Date), `Grade Hierarchy` (Grade→Sub Grade) |
-| Report-page tooltip | `TT Loan` | 320×220, `visibility: HiddenInViewMode`, 6 KPI cards, bound to 8 visuals |
+| Report-page tooltip | `TT Loan` | 320×220, `visibility: HiddenInViewMode`, 6 KPI cards, bound to all 64 data visuals |
 | Metric switcher | Overview | `Metric` table + `Selected Metric` measure driving 6 visuals |
+| Dimension switcher | Overview | `Dimension Parameter` (6 dimensions) driving the `BREAK DOWN BY` dropdown + `Breakdown Metric` |
+| Risk appetite | Risk Insights | `Risk Threshold` what-if (5–30, default 15) with a live `Threshold Impact` readout |
 | RLS | model | 8 roles, one table filter each |
 
-> **Scope honesty:** the `Metric` parameter is wired to visuals; the
-> `Dimension Parameter` (6 fields) and `Risk Threshold` what-if (5–30) exist in
-> the model with their DAX measures and are ready to be surfaced, but are not yet
-> bound to report controls. This is documented in every README rather than
-> overstated.
+> **Scope honesty:** all three parameters are wired to report controls: the
+> `Metric` switcher across the Overview page, the `Dimension Parameter` (6 fields)
+> as the break-down-by dropdown, and the `Risk Threshold` what-if (5–30) on the
+> Risk Insights page with a live loan-count readout. This is kept in sync in
+> every README rather than overstated.
 
 ---
 

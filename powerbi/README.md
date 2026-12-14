@@ -194,13 +194,13 @@ same filters apply server-side.
 | **Drill-through** | `Details` | Targets: `Loans[State Name]`, `Loans[grade]`; `requireSingleSelect = true` for both. Right-click a state or grade → *Drill through → Details*. |
 | **Drill-down** | Overview line chart | `Calendar.Date Hierarchy`, currently expanded to **Month**. |
 | | Details column chart | `Loans.Grade Hierarchy`, Grade active, Sub Grade available. |
-| **Report-page tooltip** | `TT Loan` | Page size 320×220, `visibility: HiddenInViewMode`, 6 KPI cards. Assigned to **8** visuals: Overview map + 2 bar charts; Risk 2 column charts + combo + bar chart; Details column chart. |
+| **Report-page tooltip** | `TT Loan` | Page size 320×220, `visibility: HiddenInViewMode`, 6 KPI cards. Assigned to **all 64 data visuals** across the six pages (slicers can't carry tooltips); chart visuals also expose `Risk Lift` + `Total Loan Applications` in the native tooltip. |
 | **Metric switcher** | Overview | Slicer on `Metric[Metric]`, drives `Selected Metric` across 6 visuals and the dynamic page titles. |
-| **Field parameter** | *(model only)* | `Dimension Parameter` with 6 fields, sort column included. Not yet bound to a slicer. |
-| **What-if** | *(model only)* | `Risk Threshold` 5–30; `Loans Above DTI Threshold` uses `Risk Threshold Value`. Not yet bound to a control. |
+| **Field parameter** | Overview | `Dimension Parameter` with 6 fields, sort column included; surfaced as the `BREAK DOWN BY` dropdown driving `Breakdown Metric` on the breakdown chart. |
+| **What-if** | Risk Insights | `Risk Threshold` 5–30 (default 15); numeric slicer + `Threshold Impact` readout card (e.g. 15 → 16,155 loans · 41.9% of book). |
 
-> The last two are deliberately documented as **built but not surfaced**. Wiring
-> them is one slicer/card away in Desktop (see the roadmap).
+> All three parameters are now wired to report controls; the counts above track
+> the current model (92 measures).
 
 ---
 
